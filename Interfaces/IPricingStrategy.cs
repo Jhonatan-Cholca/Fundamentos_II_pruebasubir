@@ -8,4 +8,5 @@ namespace HotelReservationSystem.Interfaces;
         
         // Muestra en consola el detalle del cálculo
         void PrintCalculation(decimal basePrice, int nights);
+        //test para validar el cambio
     }
